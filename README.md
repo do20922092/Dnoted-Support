@@ -4,6 +4,6 @@ Official GitHub Pages site for **Dnoted** (iPad, iPhone & Apple Silicon Mac).
 
 ## App Store Connect URLs
 
-- **Marketing URL:** https://do20922092.github.io/LumaNote-Support/
-- **Support URL:** https://do20922092.github.io/LumaNote-Support/support.html
-- **Privacy Policy URL:** https://do20922092.github.io/LumaNote-Support/privacy-policy.html
+- **Marketing URL:** https://do20922092.github.io/Dnoted-Support/
+- **Support URL:** https://do20922092.github.io/Dnoted-Support/support.html
+- **Privacy Policy URL:** https://do20922092.github.io/Dnoted-Support/privacy-policy.html
