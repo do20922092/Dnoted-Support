@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — LumaNote</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --border: #e2e8f0;
+      --badge-bg: #eef2ff;
+      --badge-text: #3730a3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #818cf8;
+        --accent-hover: #a5b4fc;
+        --border: #1f2937;
+        --badge-bg: #1e1b4b;
+        --badge-text: #c7d2fe;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 20px 0;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--accent);
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    header { margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.14;
+      margin: 0 0 10px;
+      letter-spacing: -0.025em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .tile {
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .tile strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .tile span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn:hover { opacity: 0.9; text-decoration: none; }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p strong { color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    li strong { color: var(--text); }
+    li:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="./index.html">LumaNote</a>
+    <div class="nav-links">
+      <a href="./index.html">Overview</a>
+      <a class="active" href="./support.html">Support</a>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+    </div>
+  </nav>
+  <main class="container">
+    <header>
+      <span class="badge">Help &amp; Frequently Asked Questions</span>
+      <h1>LumaNote Support</h1>
+      <p class="subtitle">Quick answers for LumaNote on iPad, iPhone, and Mac.</p>
+    </header>
+
+    <section class="card">
+      <h2>How do I export, share, or print my notes?</h2>
+      <p>Tap the <strong>Share</strong> icon in the top-right toolbar (or press <code>Shift + Cmd + E</code> with a hardware keyboard). Choose <strong>Current Page</strong> or <strong>All Pages</strong>, select PDF, 2&times; Retina PNG, Markdown, or an editable <code>.lumanote</code> file, toggle <strong>Include Paper Background</strong> off when printing on physical paper, or use Quick Actions for AirPrint, Copy Page Image, Save to Photos, and AI handoff.</p>
+    </section>
+
+    <section class="card">
+      <h2>How do I change Scroll Direction or auto-add pages?</h2>
+      <p>Tap the <strong>Scroll Direction</strong> icon in the top-right bar to switch between Vertical and Horizontal page flow anytime. Pulling past the last page automatically adds a new page matching your current paper template (you can toggle this anytime in the <code>&hellip;</code> workspace menu).</p>
+    </section>
+
+    <section class="card">
+      <h2>How does iCloud Sync work?</h2>
+      <p>Make sure you are signed into the same Apple Account on each device and that iCloud Drive is enabled in <strong>Settings &rarr; [Your Name] &rarr; iCloud</strong>. LumaNote syncs automatically through your private CloudKit container—no separate LumaNote account is needed.</p>
+    </section>
+
+    <section class="card">
+      <h2>How do I connect Gemini, Grok, ChatGPT, Claude, or Ollama?</h2>
+      <p>Open <strong>Luma AI</strong> in any notebook and tap the gear icon (<strong>AI Settings</strong>). Apple On-Device Intelligence works out of the box for free and offline. To enable cloud multimodal vision or reasoning, pick your provider and paste your own API key—it is stored strictly in your device's encrypted Apple Keychain.</p>
+    </section>
+
+    <section class="card">
+      <h2>How do I back up or move my entire library?</h2>
+      <p>Open <strong>Library Settings &rarr; Backup &amp; Restore</strong> to export a lossless <code>.lumanote</code> archive containing your folders, notebooks, PencilKit strokes, stickers, synced audio notes, templates, and flashcards. Open any <code>.lumanote</code> file from Files or AirDrop to restore it immediately.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>Need help, found a bug, or want to request a feature? Open a ticket on our support tracker and include your device model and iOS/iPadOS version.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/do20922092/LumaNote-Support/issues/new">Open a Support Ticket</a>
+        <a class="btn btn-secondary" href="https://github.com/do20922092/LumaNote-Support/issues">View Support Portal</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 LumaNote &middot; <a href="./index.html">Overview</a> &middot; <a href="./privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
