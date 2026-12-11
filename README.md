@@ -1,6 +1,6 @@
-# LumaNote Support & Privacy Policy
+# Dnoted Support & Privacy Policy
 
-Official GitHub Pages site for **LumaNote** (iPad, iPhone & Apple Silicon Mac).
+Official GitHub Pages site for **Dnoted** (iPad, iPhone & Apple Silicon Mac).
 
 ## App Store Connect URLs
 
